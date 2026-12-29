@@ -1,0 +1,4 @@
+{
+  "name": "usage-dashboard",
+  "description": "Plug-and-play local usage analytics dashboard for Antigravity, GPT (Codex), and Claude Code (zero-dependency bundled plugin)."
+}
