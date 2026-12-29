@@ -49,8 +49,8 @@
   ```
 - **命令行**：`node usage-dashboard/dist/server.mjs --web`（可选 `--port=3890` 指定端口）。
 
-### 方式三：接入其他支持 MCP 的 Agent（Cursor / Codex / Claude Code / Cline 等）
-在对应客户端的 MCP 配置中添加：
+### 方式三：接入其他支持 MCP 的 Agent（Codex / Cursor / Claude Code / Cline 等）
+在对应客户端的 MCP 配置中添加（例如 Codex 桌面端写在 `~/.codex/config.toml`）：
 ```json
 {
   "mcpServers": {
@@ -61,6 +61,14 @@
   }
 }
 ```
+接入后提供两个直观工具：
+- **`open_usage_dashboard`**：直接在对话里输出排版好的 Markdown 统计表（只展示你自选开启的模块）。
+- **`open_usage_web`**：一键在本地启动 `http://127.0.0.1:3890` 并自动弹出浏览器查看完整交互式热力图看板。
+
+#### Codex 桌面端快捷指令（可选）
+把本包里的 `codex-skill/usage` 文件夹复制到 `~/.codex/skills/usage`，重启 Codex 桌面端后即可直接使用：
+- 输入 **`/usage`** → 对话内直接展示清晰的 Markdown 统计表；
+- 输入 **`/usage web`**（或说「打开热力图」）→ 自动在浏览器弹出完整热力图看板。
 
 ---
 
